@@ -83,3 +83,20 @@ Use the existing project Python environment. Before handing off a plugin change:
 
 Keep CI checking all three catalogs and portable components. Update installation,
 contribution, and release documentation when the corresponding workflow changes.
+
+## Issues and pull requests
+
+Create and resolve issues to coordinate work across chats and teams. A pull
+request can stand on its own where the contribution policy permits. Link and
+resolve related issues when applicable. When creating a GitHub issue, set the
+applicable available issue fields. When planning from an issue, review its fields,
+description, and comments.
+
+## MLX checks
+
+Run checks and tests that import MLX in an authorized execution context with host
+and Apple Silicon hardware access. Avoid sandboxes that block this access.
+
+## Codanna
+
+Run `codanna mcp -h` to find the indexed code and documentation search interface.
